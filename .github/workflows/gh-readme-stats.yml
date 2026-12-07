@@ -48,15 +48,15 @@ jobs:
     steps:
       - uses: actions/checkout@v6
 
-      # NOTE: theme=nord and border_radius are repeated in every `options` string.
+      # NOTE: theme=tokyonight and border_radius are repeated in every `options` string.
       # The action takes no shared config, so changing the theme means editing all
-      # three of these lines. Same for theme=nord in generate-repo-cards.yml --
+      # three of these lines. Same for theme=tokyonight in generate-repo-cards.yml --
       # keep them in sync by hand or the README ends up visually inconsistent.
       - name: Generate stats card
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: stats
-          options: username=AlyKazani04&rank_icon=percentile&show_icons=true&hide=prs&show=reviews,prs_merged&theme=nord&include_all_commits=true&border_radius=8
+          options: username=AlyKazani04&rank_icon=percentile&show_icons=true&hide=prs&show=reviews,prs_merged&theme=tokyonight&include_all_commits=true&border_radius=8
           path: profile/stats.svg
           token: ${{ secrets.PAT_TOKEN }}
 
@@ -64,7 +64,7 @@ jobs:
         uses: stats-organization/github-readme-stats-action@v2
         with:
           card: top-langs
-          options: username=AlyKazani04&layout=compact&langs_count=5&stats_format=percentages&theme=nord&hide=Jupyter%20Notebook,php&border_radius=6
+          options: username=AlyKazani04&layout=compact&langs_count=5&stats_format=percentages&theme=tokyonight&hide=Jupyter%20Notebook,php&border_radius=6
           path: profile/top-langs.svg
           token: ${{ secrets.PAT_TOKEN }}
 
@@ -73,7 +73,7 @@ jobs:
       - name: Generate Streak Stats
         uses: DenverCoder1/github-readme-streak-stats@main
         with:
-          options: user=AlyKazani04&theme=nord&border_radius=5.5
+          options: user=AlyKazani04&theme=tokyonight&border_radius=5.5
           path: profile/streak.svg
           token: ${{ secrets.PAT_TOKEN }}
 

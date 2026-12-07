@@ -1,9 +1,9 @@
 # 👋 Hi, I’m @AlyKazani04
 
-I build backend services in Node.js and TypeScript — REST APIs, Postgres schemas, and containerized dev environments. When I'm not learning a new language/framework/concept or setting up local Docker container networks, I'm probably tweaking my system configurations or reading a [murim](https://www.google.com/search?q=Murim) [manhwa](https://www.google.com/search?q=Manhwa).
+I build backend services in Node.js and TypeScript — REST APIs, Postgres schemas, and containerized dev environments. When I'm not learning a new language/framework/concept or fine-tuning local AI model setups, I'm probably tweaking my portfolio site or reading a [murim](https://www.google.com/search?q=Murim) [manhwa](https://www.google.com/search?q=Manhwa).
 
-- 👀 **Interests:** Backend Development & reading manhwas.
-- 🌱 **Currently Learning:** Reading **Designing Data Intensive Applications**
+- 👀 **Interests:** Backend Development & reading manhwa.
+- 🌱 **Currently Learning:** Reading **Designing Data Intensive Applications**, HTML/CSS basics(I cannot make sense of this)
 - 📫 **Reach me:** [aly.kazani52@gmail.com](mailto:aly.kazani52@gmail.com) | [LinkedIn](https://www.linkedin.com/in/aly-kazani/) | [X (formerly Twitter)](https://x.com/f4ll3ndev)
 - ⚡ **Fun fact:** My favorite music artist is EVE.
 
@@ -34,9 +34,6 @@ I build backend services in Node.js and TypeScript — REST APIs, Postgres schem
 -->
 
 <p align="center">
-  <a href="https://github.com/AlyKazani04/Lambda">
-    <img src="profile/lambda-repo.svg" height="120" />
-  </a>
   <a href="https://github.com/AlyKazani04/OhMyNewTabPage">
     <img src="profile/new-tab-repo.svg" height="120" />
   </a>
@@ -46,15 +43,13 @@ I build backend services in Node.js and TypeScript — REST APIs, Postgres schem
 
 ### 🛠️ What I build with
 
-| Stack                               | Where it's used                                                   |
-| :---------------------------------- | :---------------------------------------------------------------- |
-| Node.js, Express, TypeScript        | Lambda — L7/L4 reverse proxy, packet capture                      |
-| PostgreSQL, Prisma ORM              | NoteStack — normalized schema on Neon                             |
-| Docker Compose, Redis               | Lambda — multi-service dev env, capped event log                  |
-| Python, PyTorch-adjacent ML tooling | AI Resume Analyzer — local embeddings via Ollama                  |
-| React, TypeScript                   | Working knowledge — studied hooks and internals, not shipped solo |
-
-#### Backend is where I'm strongest; frontend I'm actively building up
+| Stack                               | Where it's used                                  |
+| :---------------------------------- | :----------------------------------------------- |
+| Node.js, Express, TypeScript        | Lambda — L7/L4 reverse proxy, packet capture     |
+| PostgreSQL, Prisma ORM              | NoteStack — normalized schema on Neon            |
+| Docker Compose, Redis               | Lambda — multi-service dev env, capped event log |
+| Python, PyTorch-adjacent ML tooling | AI Resume Analyzer — local embeddings via Ollama |
+| React, TypeScript                   | Working knowledge, nothing shipped (yet)         |
 
 ## 📊 Stats
 
